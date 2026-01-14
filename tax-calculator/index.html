@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tax calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+  <h1>Progressive Tax Calculator</h1>
+  <form id="taxForm">
+    <label for="income">Income (KES)</label>
+    <input type="text" id="income" placeholder="Enter income (e.g. 30,000)" inputmode="numeric" required />
+    <button type="submit">Calculate Tax</button>
+  </form>
+  <p id="result" aria-live="polite"></p>
+  <script type="module" src="./app.js"></script>
+  </div>
+</body>
+</html>
